@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../assets/style.css">
+    <link rel="stylesheet" type="text/css" href="../assets/open-modal-button-style.css">
+    <link rel="stylesheet" type="text/css" href="../assets/search-style.css">
+    <title>XML Data</title>
+</head>
+<body>
+        <h1>XML Data</h1>
+
+        <div class="container">
+
+        <!-- Elegant search bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <br>
+
+        <!-- Add button -->
+        <button id="openModalBtn"><strong>Add Data</strong></button>
+
+        <!--DataTable-->
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Content</th>
+                    <th>Keyword</th>
+                    <th>Summary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be added here using JavaScript -->
+            </tbody>
+        </table>
+
+        <div id="myModal" class="modal">
+            <div class="modal-content">
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../context/parse-xml-data.js"></script>
+    <script src="../context/open-modal-button.js"></script>
+    
+</body>
+</html>

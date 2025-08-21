@@ -1,0 +1,22 @@
+/* Styles for the fixed button */
+#openModalBtn {
+    position: fixed;
+    bottom: 20px; /* Adjust the top position as needed */
+    right: 15px; /* Adjust the right position as needed */
+    background-color: rgb(226, 6, 255);
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.8);
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+/* Style the button on hover */
+#openModalBtn:hover {
+    background-color: rgb(25, 0, 255);
+    color: #000000;
+}
